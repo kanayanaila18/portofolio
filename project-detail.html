@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0c0b0e">
+
+  <meta name="description"
+    content="Dokumentasi proyek GuardNet AI oleh Kanaya Naila.">
+
+  <title>GuardNet AI — Kanaya Naila</title>
+
+  <!-- GOOGLE FONTS -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- MAIN CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- PROJECT DETAIL JS -->
+  <script src="project-detail.js" defer></script>
+
+  <style>
+    /* =========================================
+       01. GLOBAL
+    ========================================= */
+
+    .project-detail-page {
+      --pd-bg: #0c0b0e;
+      --pd-panel: #151318;
+      --pd-panel-light: #1c1820;
+      --pd-text: #f5eff3;
+      --pd-muted: #b8afb8;
+      --pd-soft: #8e858f;
+      --pd-accent: #d9a9bf;
+      --pd-line: rgba(217,169,191,.18);
+
+      width: min(1160px, calc(100% - 72px)) !important;
+      margin: 0 auto !important;
+      padding-top: 0 !important;
+      color: var(--pd-text);
+      font-family: "DM Sans", sans-serif;
+      box-sizing: border-box;
+    }
+
+    .project-detail-page *,
+    .project-detail-page *::before,
+    .project-detail-page *::after {
+      box-sizing: border-box;
+    }
+
+    .project-detail-page a {
+      text-decoration: none;
+    }
+
+    /* =========================================
+       02. HEADER LOGO
+    ========================================= */
+
+    .header .brand-kanaya {
+      display: inline-flex !important;
+      align-items: center !important;
+      font-family: "Playfair Display", serif !important;
+      font-size: 30px !important;
+      font-weight: 600 !important;
+      letter-spacing: -1.3px !important;
+      line-height: 1 !important;
+      color: #f7eff4 !important;
+      text-decoration: none !important;
+    }
+
+    .header .brand-kanaya .brand-name {
+      font-family: inherit !important;
+      font-size: inherit !important;
+      font-weight: inherit !important;
+      letter-spacing: inherit !important;
+    }
+
+    .header .brand-kanaya .brand-dot {
+      color: #d9a9bf !important;
+    }
+
+    /* =========================================
+       03. HERO
+    ========================================= */
+
+    .project-detail-page .detail-hero {
+      padding: 48px 0 35px !important;
+      margin: 0 !important;
+    }
+
+    .project-detail-page .detail-back {
+      display: inline-flex !important;
+      align-items: center;
+      gap: 9px;
+      margin: 0 0 35px !important;
+      color: var(--pd-muted) !important;
+      font-size: 12px !important;
+      transition: color .25s ease;
+    }
+
+    .project-detail-page .detail-back:hover {
+      color: var(--pd-accent) !important;
+    }
+
+    .project-detail-page .detail-hero-grid {
+      display: grid !important;
+      grid-template-columns: minmax(0, 1.05fr) minmax(320px, .85fr) !important;
+      align-items: center !important;
+      gap: 48px !important;
+      width: 100% !important;
+    }
+
+    .project-detail-page .detail-copy {
+      min-width: 0;
+    }
+
+    .project-detail-page .detail-eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 20px !important;
+      color: var(--pd-accent) !important;
+      font-family: "DM Mono", monospace !important;
+      font-size: 10px !important;
+      letter-spacing: 2.5px !important;
+      line-height: 1.6;
+    }
+
+    .project-detail-page .detail-eyebrow::before {
+      content: "";
+      width: 22px;
+      height: 1px;
+      background: var(--pd-accent);
+    }
+
+    .project-detail-page .detail-title {
+      margin: 0 0 22px !important;
+      color: var(--pd-text) !important;
+      font-family: "Manrope", sans-serif !important;
+      font-size: clamp(45px, 5.5vw, 72px) !important;
+      font-weight: 800 !important;
+      letter-spacing: -3.5px !important;
+      line-height: 1.08 !important;
+      overflow-wrap: anywhere;
+    }
+
+    .project-detail-page .detail-lead {
+      max-width: 600px !important;
+      margin: 0 !important;
+      color: var(--pd-muted) !important;
+      font-size: 15px !important;
+      line-height: 1.9 !important;
+    }
+
+    /* =========================================
+       04. IMAGE PREVIEW
+    ========================================= */
+
+    .project-detail-page .detail-visual {
+      position: relative !important;
+      display: block !important;
+      width: 100% !important;
+      max-width: 480px !important;
+      min-width: 0 !important;
+      justify-self: end !important;
+      align-self: center !important;
+      padding: 11px !important;
+      margin: 0 !important;
+      overflow: hidden !important;
+      background: var(--pd-panel) !important;
+      border: 1px solid var(--pd-line) !important;
+      border-radius: 12px !important;
+      box-shadow: 0 20px 55px rgba(0,0,0,.22);
+      box-sizing: border-box !important;
+    }
+
+    .project-detail-page .detail-visual::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background:
+        linear-gradient(
+          135deg,
+          rgba(217,169,191,.07),
+          transparent 40%
+        );
+    }
+
+    .project-detail-page .detail-visual-label {
+      position: relative;
+      display: flex !important;
+      align-items: center;
+      justify-content: space-between;
+      margin: 2px 2px 10px !important;
+      color: var(--pd-soft) !important;
+      font-family: "DM Mono", monospace !important;
+      font-size: 9px !important;
+      letter-spacing: 1.5px !important;
+    }
+
+    .project-detail-page .detail-visual-label::after {
+      content: "LIVE PREVIEW";
+      color: var(--pd-accent);
+      font-size: 8px;
+    }
+
+    .project-detail-page .detail-project-image {
+      position: relative;
+      display: block !important;
+      width: 100% !important;
+      height: auto !important;
+      max-height: 370px !important;
+      margin: 0 !important;
+      object-fit: contain !important;
+      object-position: center !important;
+      background: #100e12;
+      border-radius: 6px;
+    }
+
+    .project-detail-page .detail-image-caption {
+      padding: 12px 3px 2px !important;
+      color: #b9a5b2 !important;
+      font-family: "DM Mono", monospace !important;
+      font-size: 8px !important;
+      letter-spacing: 1.3px !important;
+    }
+
+    .project-detail-page .detail-image-error {
+      color: #e8a6ad;
+      font-size: 12px;
+    }
+
+    /* =========================================
+       05. PROJECT METADATA
+    ========================================= */
+
+    .project-detail-page .project-info-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      margin: 38px 0 65px;
+      background: var(--pd-panel);
+      border: 1px solid var(--pd-line);
+      border-radius: 9px;
+      overflow: hidden;
+    }
+
+    .project-detail-page .project-info-item {
+      min-width: 0;
+      padding: 19px 20px;
+      border-right: 1px solid var(--pd-line);
+    }
+
+    .project-detail-page .project-info-item:last-child {
+      border-right: 0;
+    }
+
+    .project-detail-page .project-info-item small {
+      display: block;
+      margin-bottom: 9px;
+      color: var(--pd-soft);
+      font-family: "DM Mono", monospace;
+      font-size: 9px;
+      letter-spacing: 1.4px;
+    }
+
+    .project-detail-page .project-info-item strong {
+      display: block;
+      color: var(--pd-text);
+      font-size: 12px;
+      font-weight: 600;
+      line-height: 1.6;
+    }
+
+    /* =========================================
+       06. SECTION INTRO
+    ========================================= */
+
+    .project-detail-page .section-heading {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 28px;
+    }
+
+    .project-detail-page .section-kicker {
+      display: block;
+      margin-bottom: 10px;
+      color: var(--pd-accent);
+      font-family: "DM Mono", monospace;
+      font-size: 9px;
+      letter-spacing: 2px;
+    }
+
+    .project-detail-page .section-main-title {
+      margin: 0;
+      color: var(--pd-text);
+      font-family: "Manrope", sans-serif;
+      font-size: clamp(25px, 3vw, 34px);
+      font-weight: 700;
+      letter-spacing: -1.2px;
+    }
+
+    .project-detail-page .section-index {
+      color: #786d78;
+      font-family: "DM Mono", monospace;
+      font-size: 11px;
+      white-space: nowrap;
+    }
+
+    /* =========================================
+       07. MAIN CONTENT
+    ========================================= */
+
+    .project-detail-page .detail-layout {
+      display: grid !important;
+      grid-template-columns: minmax(0, 1fr) 270px !important;
+      align-items: start !important;
+      gap: 55px !important;
+      padding: 0 0 75px !important;
+    }
+
+    .project-detail-page #detail-body {
+      width: 100%;
+      min-width: 0;
+      max-width: 760px;
+      color: var(--pd-muted) !important;
+      font-family: "DM Sans", sans-serif !important;
+      font-size: 14px !important;
+      line-height: 1.9 !important;
+    }
+
+    .project-detail-page #detail-body h2 {
+      position: relative;
+      margin: 42px 0 16px !important;
+      padding-left: 16px !important;
+      color: var(--pd-text) !important;
+      font-family: "Manrope", sans-serif !important;
+      font-size: clamp(21px, 2.5vw, 27px) !important;
+      font-weight: 700 !important;
+      letter-spacing: -.8px !important;
+      line-height: 1.4 !important;
+    }
+
+    .project-detail-page #detail-body h2:first-child {
+      margin-top: 0 !important;
+    }
+
+    .project-detail-page #detail-body h2::before {
+      content: "";
+      position: absolute;
+      top: 5px;
+      bottom: 5px;
+      left: 0;
+      width: 3px;
+      border-radius: 5px;
+      background: var(--pd-accent);
+    }
+
+    .project-detail-page #detail-body h3 {
+      margin: 25px 0 12px !important;
+      color: #eee5eb !important;
+      font-size: 16px !important;
+      font-weight: 600 !important;
+    }
+
+    .project-detail-page #detail-body p {
+      max-width: 740px;
+      margin: 0 0 17px !important;
+      color: var(--pd-muted) !important;
+      font-size: 14px !important;
+      line-height: 1.9 !important;
+    }
+
+    .project-detail-page #detail-body ul,
+    .project-detail-page #detail-body ol {
+      display: grid;
+      gap: 10px;
+      margin: 16px 0 24px !important;
+      padding-left: 22px !important;
+    }
+
+    .project-detail-page #detail-body li {
+      padding-left: 3px;
+      color: var(--pd-muted);
+      font-size: 14px;
+      line-height: 1.85;
+    }
+
+    .project-detail-page #detail-body li::marker {
+      color: var(--pd-accent);
+    }
+
+    .project-detail-page #detail-body strong {
+      color: var(--pd-text) !important;
+      font-weight: 600;
+    }
+
+    .project-detail-page #detail-body hr {
+      margin: 33px 0 !important;
+      border: 0;
+      border-top: 1px solid var(--pd-line);
+    }
+
+    /* =========================================
+       08. SIDEBAR
+    ========================================= */
+
+    .project-detail-page .detail-sidebar {
+      position: sticky;
+      top: 30px;
+      padding: 23px !important;
+      background: var(--pd-panel);
+      border: 1px solid var(--pd-line);
+      border-radius: 10px;
+    }
+
+    .project-detail-page .detail-sidebar h3 {
+      margin: 0 0 20px !important;
+      color: var(--pd-text);
+      font-family: "Manrope", sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+    }
+
+    .project-detail-page .detail-meta-row {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      padding: 15px 0 !important;
+      border-top: 1px solid var(--pd-line);
+    }
+
+    .project-detail-page .detail-meta-row small {
+      color: var(--pd-soft);
+      font-family: "DM Mono", monospace;
+      font-size: 9px;
+      letter-spacing: 1.3px;
+    }
+
+    .project-detail-page .detail-meta-row b {
+      color: #e9dfe6;
+      font-size: 12px;
+      font-weight: 500;
+      line-height: 1.7;
+    }
+
+    .project-detail-page .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .project-detail-page .tags span {
+      padding: 6px 9px;
+      color: #dfc4d1;
+      background: rgba(217,169,191,.08);
+      border: 1px solid rgba(217,169,191,.2);
+      border-radius: 4px;
+      font-size: 10px;
+    }
+
+    /* =========================================
+       09. FOOTER
+    ========================================= */
+
+    .project-detail-page .detail-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 24px 0 35px !important;
+      border-top: 1px solid var(--pd-line);
+    }
+
+    .project-detail-page .detail-footer a {
+      color: var(--pd-accent) !important;
+      font-size: 12px;
+    }
+
+    .project-detail-page .detail-footer span {
+      color: var(--pd-soft);
+      font-family: "DM Mono", monospace;
+      font-size: 8px;
+      letter-spacing: 1.3px;
+    }
+
+    /* =========================================
+       10. TABLET
+    ========================================= */
+
+    @media (max-width: 900px) {
+
+      .project-detail-page {
+        width: calc(100% - 48px) !important;
+      }
+
+      .project-detail-page .detail-hero-grid {
+        grid-template-columns: minmax(0, 1fr) minmax(260px, .85fr) !important;
+        gap: 25px !important;
+      }
+
+      .project-detail-page .detail-title {
+        font-size: clamp(40px, 5vw, 55px) !important;
+        letter-spacing: -2.5px !important;
+      }
+
+      .project-detail-page .detail-lead {
+        font-size: 13px !important;
+      }
+
+      .project-detail-page .detail-visual {
+        max-width: 100% !important;
+      }
+
+      .project-detail-page .detail-project-image {
+        max-height: 290px !important;
+      }
+
+      .project-detail-page .detail-layout {
+        grid-template-columns: minmax(0, 1fr) 235px !important;
+        gap: 30px !important;
+      }
+    }
+
+    /* =========================================
+       11. MOBILE
+    ========================================= */
+
+    @media (max-width: 680px) {
+
+      .project-detail-page {
+        width: calc(100% - 36px) !important;
+      }
+
+      .header .brand-kanaya {
+        font-size: 27px !important;
+      }
+
+      .project-detail-page .detail-hero {
+        padding: 28px 0 25px !important;
+      }
+
+      .project-detail-page .detail-back {
+        margin-bottom: 27px !important;
+        font-size: 11px !important;
+      }
+
+      .project-detail-page .detail-hero-grid {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 23px !important;
+      }
+
+      .project-detail-page .detail-copy {
+        width: 100%;
+      }
+
+      .project-detail-page .detail-eyebrow {
+        margin-bottom: 13px !important;
+        font-size: 9px !important;
+        letter-spacing: 2px !important;
+      }
+
+      .project-detail-page .detail-title {
+        margin-bottom: 15px !important;
+        font-size: clamp(36px, 9vw, 47px) !important;
+        letter-spacing: -2px !important;
+        line-height: 1.12 !important;
+      }
+
+      .project-detail-page .detail-lead {
+        max-width: 100% !important;
+        font-size: 13px !important;
+        line-height: 1.85 !important;
+      }
+
+      .project-detail-page .detail-visual {
+        width: 100% !important;
+        max-width: 350px !important;
+        margin: 0 auto !important;
+        padding: 9px !important;
+        align-self: center !important;
+      }
+
+      .project-detail-page .detail-project-image {
+        width: 100% !important;
+        height: auto !important;
+        max-height: 260px !important;
+        object-fit: contain !important;
+      }
+
+      .project-detail-page .detail-visual-label {
+        font-size: 8px !important;
+      }
+
+      .project-detail-page .detail-image-caption {
+        font-size: 7px !important;
+      }
+
+      /* METADATA */
+      .project-detail-page .project-info-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        margin: 28px 0 45px;
+      }
+
+      .project-detail-page .project-info-item {
+        padding: 14px;
+        border-bottom: 1px solid var(--pd-line);
+      }
+
+      .project-detail-page .project-info-item:nth-child(2) {
+        border-right: 0;
+      }
+
+      .project-detail-page .project-info-item:nth-child(3),
+      .project-detail-page .project-info-item:nth-child(4) {
+        border-bottom: 0;
+      }
+
+      .project-detail-page .project-info-item small {
+        font-size: 8px;
+      }
+
+      .project-detail-page .project-info-item strong {
+        font-size: 11px;
+      }
+
+      /* CONTENT */
+      .project-detail-page .detail-layout {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 30px !important;
+        padding-bottom: 45px !important;
+      }
+
+      .project-detail-page #detail-body {
+        width: 100% !important;
+        max-width: none !important;
+        font-size: 13px !important;
+      }
+
+      .project-detail-page #detail-body h2 {
+        margin: 34px 0 14px !important;
+        padding-left: 12px !important;
+        font-size: 21px !important;
+      }
+
+      .project-detail-page #detail-body h2::before {
+        width: 2px;
+      }
+
+      .project-detail-page #detail-body p,
+      .project-detail-page #detail-body li {
+        font-size: 13px !important;
+        line-height: 1.85 !important;
+      }
+
+      .project-detail-page #detail-body hr {
+        margin: 26px 0 !important;
+      }
+
+      /* SIDEBAR */
+      .project-detail-page .detail-sidebar {
+        position: static !important;
+        width: 100% !important;
+        padding: 19px !important;
+      }
+
+      .project-detail-page .detail-footer {
+        align-items: flex-start !important;
+        flex-direction: column !important;
+        gap: 11px !important;
+      }
+    }
+
+    /* =========================================
+       12. SMALL MOBILE
+    ========================================= */
+
+    @media (max-width: 380px) {
+
+      .project-detail-page {
+        width: calc(100% - 28px) !important;
+      }
+
+      .project-detail-page .detail-title {
+        font-size: 34px !important;
+      }
+
+      .project-detail-page .detail-visual {
+        max-width: 310px !important;
+      }
+
+      .project-detail-page .detail-project-image {
+        max-height: 220px !important;
+      }
+
+      .project-detail-page .project-info-item {
+        padding: 12px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- =========================================
+       HEADER
+  ========================================= -->
+
+  <header class="header">
+    <nav class="nav container">
+
+      <a class="brand brand-kanaya" href="index.html#home">
+        <span class="brand-name">
+          Kanaya<span class="brand-dot">.</span>
+        </span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Buka menu"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="index.html#profile">Profil</a>
+        <a href="certificates.html">Sertifikasi</a>
+        <a class="nav-current" href="projects.html">Project</a>
+
+        <a href="index.html#contact" class="nav-contact">
+          Hubungi saya <span>↗</span>
+        </a>
+      </div>
+
+    </nav>
+  </header>
+
+  <!-- =========================================
+       MAIN
+  ========================================= -->
+
+  <main class="container project-detail-page">
+
+    <!-- HERO -->
+    <section class="detail-hero">
+
+      <a class="detail-back" href="projects.html">
+        ← Kembali ke semua project
+      </a>
+
+      <div class="detail-hero-grid">
+
+        <!-- PROJECT TITLE -->
+        <div class="detail-copy">
+
+          <p class="detail-eyebrow" id="detail-category">
+            PROJECT / DEEP LEARNING
+          </p>
+
+          <h1 class="detail-title" id="detail-title">
+            GuardNet AI
+          </h1>
+
+          <p class="detail-lead" id="detail-lead">
+            Sistem deteksi dini konten yang terindikasi mempromosikan
+            judi online. GuardNet AI menggabungkan analisis teks,
+            pemeriksaan bukti pembayaran, pemetaan indikator, dan
+            analisis visual untuk membantu proses dokumentasi
+            serta pelaporan konten mencurigakan.
+          </p>
+
+        </div>
+
+        <!-- PROJECT PREVIEW -->
+        <div class="detail-visual" id="detail-visual">
+
+          <span class="detail-visual-label">
+            PROJECT PREVIEW
+          </span>
+
+          <img
+            id="guardnet-project-image"
+            src="foto/foto%20judol.png"
+            alt="Preview analisis konten GuardNet AI"
+            class="detail-project-image"
+          >
+
+          <div class="detail-image-caption">
+            DETECT · ANALYZE · DOCUMENT
+          </div>
+
+          <p
+            id="image-error"
+            class="detail-image-error"
+            role="status"
+            hidden
+          >
+            Gambar belum dapat dimuat.
+            Periksa lokasi file gambar.
+          </p>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROJECT INFORMATION -->
+    <section class="project-info-strip">
+
+      <div class="project-info-item">
+        <small>PROJECT TYPE</small>
+        <strong>AI / Deep Learning</strong>
+      </div>
+
+      <div class="project-info-item">
+        <small>PROJECT STATUS</small>
+        <strong>Dalam Pengembangan</strong>
+      </div>
+
+      <div class="project-info-item">
+        <small>MAIN FOCUS</small>
+        <strong>AI Multimodal</strong>
+      </div>
+
+
+    </section>
+
+    <!-- CONTENT HEADING -->
+    <div class="section-heading">
+      <div>
+        <span class="section-kicker">PROJECT DOCUMENTATION</span>
+        <h2 class="section-main-title">Mengenal GuardNet AI</h2>
+      </div>
+
+      <span class="section-index"></span>
+    </div>
+
+    <!-- PROJECT DETAILS -->
+    <section class="detail-layout">
+
+      <article id="detail-body">
+
+        <!-- 01 -->
+        <h2>Tentang project</h2>
+
+        <p>
+          <strong>GuardNet AI</strong> merupakan proyek pengembangan
+          sistem deteksi dini untuk mengidentifikasi konten digital
+          yang terindikasi mempromosikan aktivitas judi online.
+          Sistem ini dirancang untuk membantu proses analisis dan
+          dokumentasi konten mencurigakan secara lebih terstruktur.
+        </p>
+
+        <p>
+          Pendekatan yang digunakan adalah analisis AI multimodal,
+          sehingga pemeriksaan tidak hanya bergantung pada teks,
+          tetapi juga mempertimbangkan informasi visual dan
+          indikator lain yang ditemukan dalam konten.
+        </p>
+
+        <hr>
+
+        <!-- 02 -->
+        <h2>Latar belakang</h2>
+
+        <p>
+          Promosi judi online dapat ditemukan dalam berbagai bentuk
+          konten digital, seperti unggahan gambar, teks promosi,
+          tautan, hingga informasi pembayaran. Pola tersebut
+          membuat proses identifikasi secara manual menjadi
+          kurang efisien ketika jumlah konten yang harus diperiksa
+          semakin banyak.
+        </p>
+
+        <p>
+          GuardNet AI dikembangkan sebagai pendekatan berbasis
+          teknologi untuk membantu mengenali indikator tersebut
+          dan menyajikan hasil analisis dalam bentuk yang lebih
+          mudah ditinjau.
+        </p>
+
+        <hr>
+
+        <!-- 03 -->
+        <h2>Pendekatan dan fitur utama</h2>
+
+        <ul>
+          <li>
+            <strong>Text Classification:</strong>
+            menganalisis teks untuk mengidentifikasi kata,
+            frasa, dan pola promosi yang mencurigakan.
+          </li>
+
+          <li>
+            <strong>OCR Analysis:</strong>
+            mengekstraksi teks dari gambar agar informasi
+            di dalam konten visual dapat ikut dianalisis.
+          </li>
+
+          <li>
+            <strong>Visual Analysis:</strong>
+            memeriksa indikator visual yang berpotensi
+            berkaitan dengan promosi judi online.
+          </li>
+
+          <li>
+            <strong>Payment Intelligence:</strong>
+            mengidentifikasi indikator pembayaran,
+            termasuk informasi QRIS yang ditemukan dalam konten.
+          </li>
+
+          <li>
+            <strong>Threat Entity Graph:</strong>
+            menghubungkan indikator dan entitas yang ditemukan
+            untuk membantu proses peninjauan keterkaitan informasi.
+          </li>
+        </ul>
+
+        <hr>
+
+        <!-- 04 -->
+        <h2>Teknologi yang digunakan</h2>
+
+        <p>
+          Pengembangan GuardNet AI menggunakan Python dan FastAPI
+          sebagai bagian dari backend. Sistem dirancang dengan
+          pendekatan modular agar proses analisis teks, OCR,
+          visual, dan penggabungan hasil analisis dapat
+          dikembangkan secara bertahap.
+        </p>
+
+        <hr>
+
+        <!-- 05 -->
+        <h2>Alur kerja sistem</h2>
+
+        <ol>
+          <li>Konten digital dikumpulkan sebagai data masukan.</li>
+          <li>Sistem melakukan ekstraksi teks dan pemeriksaan visual.</li>
+          <li>Setiap modul menganalisis indikator sesuai fungsinya.</li>
+          <li>Hasil analisis digabungkan untuk membantu penilaian konten.</li>
+          <li>Informasi relevan disusun sebagai dokumentasi untuk ditinjau lebih lanjut.</li>
+        </ol>
+
+        <hr>
+
+        <!-- 06 -->
+        <h2>Tujuan dan manfaat</h2>
+
+        <p>
+          GuardNet AI bertujuan membantu proses identifikasi awal
+          konten yang terindikasi mempromosikan judi online,
+          mengurangi ketergantungan pada pemeriksaan manual,
+          serta menyediakan dokumentasi indikator yang lebih
+          terstruktur untuk mendukung proses peninjauan dan pelaporan.
+        </p>
+
+        <hr>
+
+        <!-- 07 -->
+        <h2>Status dan rencana pengembangan</h2>
+
+        <p>
+          GuardNet AI merupakan proyek pengembangan sistem deteksi
+          dini berbasis AI multimodal. Pengembangan difokuskan pada
+          integrasi analisis teks, OCR, indikator visual, dan
+          informasi pembayaran dalam satu alur pemeriksaan.
+        </p>
+
+        <p>
+          Tahap pengembangan selanjutnya diarahkan pada peningkatan
+          kualitas analisis, pengujian setiap modul, integrasi hasil
+          deteksi, serta penyempurnaan dokumentasi agar sistem
+          dapat digunakan secara lebih terstruktur.
+        </p>
+
+        <p>
+          Hasil identifikasi sistem tetap memerlukan peninjauan
+          manusia dan tidak dimaksudkan sebagai penetapan otomatis
+          bahwa suatu akun atau konten terbukti melakukan pelanggaran.
+        </p>
+
+      </article>
+
+     
+    <!-- FOOTER -->
+    <footer class="detail-footer">
+
+      <a href="projects.html">
+        ← Kembali ke portofolio
+      </a>
+
+      <span>
+        KANAYA NAILA · PROJECT NOTES
+      </span>
+
+    </footer>
+
+  </main>
+
+  <!-- IMAGE VALIDATION -->
+  <script>
+    (() => {
+      const image = document.getElementById("guardnet-project-image");
+      const error = document.getElementById("image-error");
+
+      if (!image || !error) return;
+
+      function showImageError() {
+        error.hidden = false;
+        console.error(
+          "Gambar gagal dimuat:",
+          image.currentSrc || image.src
+        );
+      }
+
+      function hideImageError() {
+        error.hidden = true;
+      }
+
+      image.addEventListener("error", showImageError);
+      image.addEventListener("load", hideImageError);
+
+      if (image.complete) {
+        image.naturalWidth === 0
+          ? showImageError()
+          : hideImageError();
+      }
+    })();
+  </script>
+
+</body>
+</html>

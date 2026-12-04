@@ -1,0 +1,442 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0d0b10">
+  <meta name="description" content="Portofolio cybersecurity Kanaya Naila — mahasiswa Sistem Informasi semester 3.">
+
+  <title>Kanaya Naila — Portfolio</title>
+
+  <!-- GOOGLE FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link href="style.css" rel="stylesheet">
+
+  <style>
+    /* =====================================
+       FOTO PROFIL
+    ===================================== */
+
+    .portrait-photo-wrap {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .naya-portrait {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .portrait-placeholder {
+      width: 100%;
+      height: 100%;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+    }
+
+    @media (max-width: 600px) {
+      .portrait-photo-wrap {
+        max-width: 100%;
+      }
+
+      .naya-portrait {
+        object-position: center;
+      }
+    }
+
+
+    /* =====================================
+       KANAYA LOGO
+       MATCH CERTIFICATES REFERENCE
+    ===================================== */
+
+    .header .brand-kanaya {
+      display: inline-flex !important;
+      align-items: center !important;
+      justify-content: flex-start !important;
+
+      font-family: "Playfair Display", serif !important;
+      font-size: 30px !important;
+      font-weight: 600 !important;
+      letter-spacing: -1.3px !important;
+      line-height: 1 !important;
+
+      color: #f7eff4 !important;
+      text-decoration: none !important;
+
+      padding: 0 !important;
+      margin: 0 !important;
+      gap: 0 !important;
+    }
+
+    .header .brand-kanaya .brand-name {
+      display: inline-block !important;
+
+      font-family: "Playfair Display", serif !important;
+      font-size: inherit !important;
+      font-weight: 600 !important;
+      letter-spacing: inherit !important;
+      line-height: 1 !important;
+
+      color: #f7eff4 !important;
+    }
+
+    .header .brand-kanaya .brand-dot {
+      color: #d9a9bf !important;
+      font-weight: 600 !important;
+    }
+
+
+    /* =====================================
+       RESPONSIVE LOGO
+    ===================================== */
+
+    @media (max-width: 680px) {
+      .header .brand-kanaya {
+        font-size: 30px !important;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <nav class="nav container">
+
+      <a class="brand brand-kanaya" href="#home">
+        <span class="brand-name">
+          Kanaya<span class="brand-dot">.</span>
+        </span>
+      </a>
+
+      <button
+        aria-expanded="false"
+        aria-label="Buka menu"
+        class="menu-toggle"
+        id="menuToggle">
+
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+
+        <a href="#profile">Profil</a>
+        <a href="certificates.html">Sertifikasi</a>
+        <a href="projects.html">Project</a>
+
+        <a class="nav-contact" href="#contact">
+          Hubungi saya <span>↗</span>
+        </a>
+
+      </div>
+    </nav>
+  </header>
+
+
+  <!-- MAIN -->
+  <main>
+
+    <!-- HERO / FOTO PROFIL -->
+    <section class="hero container" id="home">
+
+      <div class="hero-copy">
+
+        <p class="eyebrow">
+          <span class="eyebrow-line"></span>
+        </p>
+
+        <h1>
+          Kanaya Naila.<br>
+          <span>Sumitra</span><br>
+        </h1>
+
+        <p class="hero-description">
+          Hi, I’m Naya. An Informatics Engineering student
+          passionate about cybersecurity.
+        </p>
+
+        <div class="hero-actions">
+
+          <a class="button button-dark" href="projects.html">
+            Lihat proyek <span>↗</span>
+          </a>
+
+          <a class="text-button" href="#profile">
+            Kenali saya <span>↓</span>
+          </a>
+
+        </div>
+
+        <div class="hero-bottomline">
+
+          <span class="availability-dot"></span>
+
+          OPEN TO LEARNING, COLLABORATION &amp; INTERNSHIP
+
+          <span class="hero-year"></span>
+
+        </div>
+
+      </div>
+
+
+      <!-- FOTO PROFIL -->
+      <div class="hero-visual hero-photo-visual">
+
+        <div class="portrait-photo-card">
+
+          <div class="portrait-photo-wrap">
+
+            <img
+              alt="Foto Kanaya Naila"
+              class="naya-portrait"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"
+              onload="this.nextElementSibling.style.display='none'"
+              src="foto/foto profill.jpeg">
+
+            <div
+              aria-label="Tempat foto Kanaya"
+              class="portrait-placeholder"
+              style="display:none">
+
+              <span class="placeholder-orbit orbit-one"></span>
+              <span class="placeholder-orbit orbit-two"></span>
+
+              <span class="placeholder-icon">
+                AP<span>.</span>
+              </span>
+
+              <small>MASUKKAN FOTO KAMU</small>
+
+            </div>
+
+          </div>
+
+          <div class="photo-caption">
+
+            <div>
+              <b>Kanaya Naila</b>
+              <small>Informatics Engineering student · UDINUS</small>
+            </div>
+
+            <span></span>
+
+          </div>
+
+        </div>
+
+        <div class="photo-orbit orbit-deco-one"></div>
+        <div class="photo-orbit orbit-deco-two"></div>
+
+      </div>
+
+    </section>
+
+
+    <!-- PROFILE -->
+    <section class="section container" id="profile">
+
+      <div class="section-head">
+
+        <div>
+          <p class="section-kicker">PROFILE</p>
+          <h2>A little about <em>me.</em></h2>
+        </div>
+
+        <p class="section-aside"></p>
+
+      </div>
+
+
+      <div class="profile-layout profile-contact-layout">
+
+        <!-- ABOUT -->
+        <div class="profile-copy">
+
+          <p class="lead">
+            Hi! I’m Naya, an Informatics Engineering student
+            at Dian Nuswantoro University.
+          </p>
+
+          <p>
+            I’m interested in cybersecurity because I enjoy
+            learning how technology works and understanding
+            how digital systems can be kept safe. I’m currently
+            learning more about this field through online courses,
+            hands-on practice, exploring different tools, and
+            working on small projects.
+          </p>
+
+          <div class="signature">
+            <span></span>
+            <small>LEARN · EXPLORE · IMPROVE</small>
+          </div>
+
+
+          <!-- SKILLS -->
+          <div class="skills-card-wrap skills-inline-wrap">
+
+            <p class="skills-card-label">SKILLS</p>
+
+            <section
+              aria-labelledby="skillsDirectTitle"
+              class="skills-direct-panel skills-compact-panel">
+
+              <div class="skills-direct-heading">
+
+                <span
+                  aria-hidden="true"
+                  class="skills-trigger-icon">&lt;/&gt;</span>
+
+                <h3 id="skillsDirectTitle">Skills</h3>
+
+                <span
+                  aria-hidden="true"
+                  class="skills-heading-mark">×</span>
+
+              </div>
+
+
+              <div class="skills-simple-list">
+
+                <div class="skills-simple-item">
+                  <span aria-hidden="true" class="skills-item-icon">▣</span>
+                  <span>Web Development</span>
+                </div>
+
+                <div class="skills-simple-item">
+                  <span aria-hidden="true" class="skills-item-icon">&lt;/&gt;</span>
+                  <span>Programming &amp;</span>
+                </div>
+
+                <div class="skills-simple-item">
+                  <span aria-hidden="true" class="skills-item-icon">⌘</span>
+                  <span>UI/UX</span>
+                </div>
+
+              </div>
+
+            </section>
+
+          </div>
+
+        </div>
+
+
+        <!-- CONTACT -->
+        <aside class="profile-contact-card" id="contact">
+
+          <p class="section-kicker"></p>
+
+          <h2>
+            Good work begins<br>
+            with a <em>conversation.</em>
+          </h2>
+
+          <p class="profile-contact-description"></p>
+
+          <div class="contact-actions">
+
+            <a
+              class="button button-dark"
+              href="mailto:kanayanaila06@gmail.com">
+
+              Kirim email <span>↗</span>
+
+            </a>
+
+            <a
+              class="button button-light"
+              href="https://www.instagram.com/kanaya.naila/"
+              rel="noreferrer"
+              target="_blank">
+
+              Instagram ↗
+
+            </a>
+
+            <a
+              class="button button-light"
+              href="https://www.linkedin.com/in/kanaya-naila-3331b6431/"
+              rel="noreferrer"
+              target="_blank">
+
+              LinkedIn ↗
+
+            </a>
+
+          </div>
+
+
+          <div class="contact-detail">
+
+            <span>EMAIL</span>
+            <b>kanayanaila06@gmail.com</b>
+
+          </div>
+
+          <div
+            aria-hidden="true"
+            class="profile-contact-watermark">N.</div>
+
+        </aside>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <div class="container footer-inner">
+
+      <a class="brand" href="#home">
+
+        <span class="brand-mark">N.</span>
+
+        <span>
+          KANAYA
+          <small>PORTFOLIO</small>
+        </span>
+
+      </a>
+
+      <span>
+        © <span id="year"></span> KANAYA
+      </span>
+
+    </div>
+
+  </footer>
+
+
+  <!-- JAVASCRIPT -->
+  <script src="script.js"></script>
+
+  <script>
+    // Tahun otomatis
+    const yearElement = document.getElementById("year");
+
+    if (yearElement) {
+      yearElement.textContent = new Date().getFullYear();
+    }
+  </script>
+
+</body>
+</html>

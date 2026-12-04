@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141116">
+  <meta name="description" content="Koleksi sertifikat Kanaya Naila dalam bidang Networking, Machine Learning, dan bidang lainnya.">
+  <title>Certificates | Kanaya Naila</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="certificates.css">
+</head>
+<body>
+  <!-- NAVIGATION -->
+  <header class="topbar">
+    <a class="brand" href="index.html">Kanaya<span>.</span></a>
+    
+  <nav aria-label="Navigasi utama">
+    <a href="index.html">Home</a>
+    <a href="projects.html">Projects</a>
+    <a class="active" href="certificates.html">Certificates</a>
+    <a href="index.html#contact">Contact</a>
+  </nav>
+
+    <a class="connect" href="index.html#contact">Let's Connect ↗</a>
+  </header>
+
+  <main class="page-wrap">
+    <!-- PAGE INTRODUCTION -->
+    <section class="page-heading">
+      <div>
+        <p class="eyebrow">MY LEARNING JOURNEY</p>
+        <h1>Certificates<span>.</span></h1>
+        <p class="intro"></p>
+      </div>
+    </section>
+
+    <!-- FEATURED CERTIFICATES -->
+    <section class="featured-section" aria-labelledby="featuredTitle">
+      <div class="section-title">
+        <div>
+          <p class="eyebrow">SELECTED HIGHLIGHTS</p>
+          <h2 id="featuredTitle">Featured Certificates</h2>
+        </div>
+      </div>
+
+      <div class="featured-grid" id="featuredGrid">
+        <!-- FEATURED 1: NETWORKING -->
+        <article
+          class="featured-card certificate-item certificate-detail-trigger"
+          data-category="Networking"
+          data-title="Kriptografi Certificate"
+          data-issuer="IBM"
+          data-display-category="Networking"
+          data-description="Mempelajari penerapan kriptografi dalam keamanan informasi digital, mencakup enkripsi, hashing, dan digital signature untuk menjaga kerahasiaan, integritas, serta keaslian data."
+          data-image="foto/IBM COURSERA KRIPTOGRAFI.png"
+          tabindex="0" role="button"
+          aria-label="Lihat detail Kriptografi Certificate">
+          <div class="featured-image">
+            <img src="foto/IBM COURSERA KRIPTOGRAFI.png" alt="IBM Coursera Kriptografi Certificate">
+          </div>
+          <div class="featured-info">
+            <span class="pill">Networking</span>
+            <h3>Kriptografi Certificate</h3>
+            <p>IBM</p>
+          </div>
+        </article>
+
+        <!-- FEATURED 2: MACHINE LEARNING -->
+        <article
+          class="featured-card certificate-item certificate-detail-trigger"
+          data-category="Machine Learning"
+          data-title="Introduction to Machine Learning"
+          data-issuer="IBM"
+          data-display-category="Machine Learning"
+          data-description="Mempelajari konsep dan penerapan Machine Learning, mulai dari analisis data, supervised dan unsupervised learning, hingga deep learning untuk memahami proses pengembangan model pembelajaran mesin."
+          tabindex="0" role="button"
+          aria-label="Lihat detail Introduction to Machine Learning">
+          <div class="featured-image">
+            <img src="foto/IBM PROFESIONAL MECHINE LEARNING.png" alt="IBM Professional Machine Learning Certificate">
+          </div>
+          <div class="featured-info">
+            <span class="pill">Machine Learning</span>
+            <h3>Machine Learning Certificate</h3>
+            <p>IBM</p>
+          </div>
+        </article>
+
+        <!-- FEATURED 3: BTNG / OTHER -->
+        <article
+          class="featured-card certificate-item certificate-detail-trigger"
+          data-category="Networking"
+          data-title="Sertifikat Pelatihan BTNG"
+          data-issuer="BTNG 2026"
+          data-display-category="Networking"
+          data-description="Sertifikat Pelatihan BTNG Jaringan."
+          tabindex="0" role="button"
+          aria-label="Lihat detail Sertifikat Pelatihan BTNG">
+          <div class="featured-image">
+            <img src="foto/SERTIFIKAT PELATIHAN BTNG.jpeg" alt="Sertifikat Pelatihan BTNG" loading="lazy">
+          </div>
+          <div class="featured-info">
+            <span class="pill">Networking</span>
+            <h3>Sertifikat Pelatihan BTNG</h3>
+            <p>BTNG 2026</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ALL CERTIFICATES -->
+    <section class="library-section" aria-labelledby="libraryTitle">
+      <div class="section-title library-title">
+        <div>
+          <p class="eyebrow">CERTIFICATE COLLECTION</p>
+          <h2 id="libraryTitle">All Certificates <span class="count" id="totalCount">0</span></h2>
+        </div>
+      </div>
+
+      <div class="library-layout">
+        <!-- CATEGORY SIDEBAR -->
+        <aside class="sidebar">
+          <p class="sidebar-label">CATEGORIES</p>
+          <div id="categoryList" class="category-list">
+            <button class="category-button active" type="button" data-filter="All Certificates">All Certificates</button>
+            <button class="category-button" type="button" data-filter="Networking">Networking</button>
+            <button class="category-button" type="button" data-filter="Machine Learning">Machine Learning</button>
+            <button class="category-button" type="button" data-filter="Other">Other</button>
+          </div>
+
+          <div class="sidebar-note">
+            <span class="note-icon">✦</span>
+            <strong>Certificate me</strong>
+           
+          </div>
+        </aside>
+
+        <!-- CERTIFICATE LIBRARY -->
+        <div class="library-content">
+          <div class="toolbar">
+            <label class="searchbox">
+              <span>⌕</span>
+              <input id="searchInput" type="search" placeholder="Search certificate..." aria-label="Cari sertifikat">
+            </label>
+            <select id="sortSelect" aria-label="Urutkan sertifikat">
+              <option value="default">Default order</option>
+              <option value="az">Name A–Z</option>
+            </select>
+          </div>
+
+          <div id="certificateGrid" class="certificate-grid">
+            <!-- CERTIFICATE 1: CYBERSECURITY / NETWORKING -->
+            <article
+              class="certificate-card certificate-item certificate-detail-trigger"
+              data-category="Networking"
+              data-title="Cybersecurity Certificate"
+              data-issuer="IBM"
+              data-display-category="Networking"
+              data-description="Sertifikat pembelajaran yang berkaitan dengan pengenalan cybersecurity dan keamanan informasi. Sesuaikan keterangan ini dengan materi resmi pada sertifikat."
+              data-image="foto/SC IBM.png"
+              tabindex="0" role="button"
+              aria-label="Lihat detail Cybersecurity Certificate">
+              <div class="certificate-thumb">
+                <img src="foto/SC IBM.png" alt="IBM Cybersecurity Certificate" loading="lazy">
+              </div>
+              <div class="certificate-meta">
+                <h3>Cybersecurity Certificate</h3>
+                <p>IBM</p>
+                <div class="meta-bottom">
+                  <span class="pill">Networking</span>
+                  <span class="mini-arrow">↗</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- CERTIFICATE 2: KRIPTOGRAFI / NETWORKING -->
+            <article
+              class="certificate-card certificate-item certificate-detail-trigger"
+              data-category="Networking"
+              data-title="Kriptografi Certificate"
+              data-issuer="IBM"
+              data-display-category="Networking"
+              data-description="Mempelajari penerapan kriptografi dalam keamanan informasi digital, mencakup enkripsi, hashing, dan digital signature untuk menjaga kerahasiaan, integritas, serta keaslian data."
+              data-image="foto/IBM COURSERA KRIPTOGRAFI.png"
+              tabindex="0" role="button"
+              aria-label="Lihat detail Kriptografi Certificate">
+              <div class="certificate-thumb">
+                <img src="foto/IBM COURSERA KRIPTOGRAFI.png" alt="IBM Coursera Kriptografi Certificate" loading="lazy">
+              </div>
+              <div class="certificate-meta">
+                <h3>Kriptografi Certificate</h3>
+                <p>IBM</p>
+                <div class="meta-bottom">
+                  <span class="pill">Networking</span>
+                  <span class="mini-arrow">↗</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- CERTIFICATE 3: BTNG / OTHER -->
+            <article
+              class="certificate-card certificate-item certificate-detail-trigger"
+              data-category="Networking"
+              data-title="Sertifikat Pelatihan BTNG"
+              data-issuer="BTNG 2026"
+              data-display-category="Networking"
+              data-description="Sertifikat pelatihan BTNG Jaringan."
+              data-image="foto/SERTIFIKAT PELATIHAN BTNG.jpeg"
+              tabindex="0" role="button"
+              aria-label="Lihat detail Sertifikat Pelatihan BTNG">
+              <div class="certificate-thumb">
+                <img src="foto/SERTIFIKAT PELATIHAN BTNG.jpeg" alt="Sertifikat Pelatihan BTNG" loading="lazy">
+              </div>
+              <div class="certificate-meta">
+                <h3>Sertifikat Pelatihan BTNG</h3>
+                <p>BTNG 2025</p>
+                <div class="meta-bottom">
+                  <span class="pill">Networking</span>
+                  <span class="mini-arrow">↗</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- CERTIFICATE 4: MACHINE LEARNING -->
+            <article
+              class="certificate-card certificate-item certificate-detail-trigger"
+              data-category="Machine Learning"
+              data-title="Introduction to Machine Learning"
+              data-issuer="IBM"
+              data-display-category="Machine Learning"
+              data-description="Mempelajari konsep dan penerapan Machine Learning, mulai dari analisis data, supervised dan unsupervised learning, hingga deep learning untuk memahami proses pengembangan model pembelajaran mesin."
+              data-image="foto/IBM PROFESIONAL MECHINE LEARNING.png"
+              tabindex="0" role="button"
+              aria-label="Lihat detail Introduction to Machine Learning">
+              <div class="certificate-thumb">
+                <img src="foto/IBM PROFESIONAL MECHINE LEARNING.png" alt="IBM Professional Machine Learning Certificate" loading="lazy">
+              </div>
+              <div class="certificate-meta">
+                <h3>Introduction to Machine Learning</h3>
+                <p>IBM</p>
+                <div class="meta-bottom">
+                  <span class="pill">Machine Learning</span>
+                  <span class="mini-arrow">↗</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- CERTIFICATE 5: PASKIBRAKA / OTHER -->
+            <article
+              class="certificate-card certificate-item certificate-detail-trigger"
+              data-category="Other"
+              data-title="PASKIBRAKA Kota Semarang Tahun 2022"
+              data-issuer="Pemerintah Kota Semarang"
+              data-display-category="Other"
+              data-description="Piagam penghargaan PASKIBRAKA Kota Semarang dalam rangka memperingati Hari Ulang Tahun Kemerdekaan Republik Indonesia ke-77 pada tahun 2022."
+              data-image="foto/foto4.jpeg"
+              tabindex="0" role="button"
+              aria-label="Lihat detail PASKIBRAKA Kota Semarang Tahun 2022">
+              <div class="certificate-thumb">
+                <img src="foto/foto4.jpeg" alt="Piagam Penghargaan PASKIBRAKA Kota Semarang Tahun 2022" loading="lazy">
+              </div>
+              <div class="certificate-meta">
+                <h3>PASKIBRAKA Kota Semarang Tahun 2022</h3>
+                <p>Pemerintah Kota Semarang</p>
+                <div class="meta-bottom">
+                  <span class="pill">Other</span>
+                  <span class="mini-arrow">↗</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- CERTIFICATE 6: GANTI DENGAN DATA SERTIFIKAT KEDUAMU -->
+            <article
+              class="certificate-card certificate-item certificate-detail-trigger"
+              data-category="Other"
+              data-title="Sertifikat Dinus Fest 2025 Band Competiotion Universitas Dian Nuswantoro"
+              data-issuer="Nama Penyelenggara"
+              data-display-category="Other"
+              data-description="Sertifikat Panitia Dinus Fest 2025 Lomba Band yang diadakan Universitas Dian Nuswantoro."
+              data-image="foto/sertifikat-kedua.jpeg"
+              tabindex="0" role="button"
+              aria-label="Lihat detail Judul Sertifikat Kedua">
+              <div class="certificate-thumb">
+                <img src="foto/SERTIFIKAT EVENT DINUS FEST.jpg" alt="Sertifikat Kedua" loading="lazy">
+              </div>
+              <div class="certificate-meta">
+                <h3>Sertifikat Event Dinus Fest 2025 Band Competition</h3>
+                <p>Universitas Dian Nuswantoro</p>
+                <div class="meta-bottom">
+                  <span class="pill">Other</span>
+                  <span class="mini-arrow">↗</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- EMPTY STATE -->
+          <div id="emptyState" class="empty-state" hidden>
+            <span>✧</span>
+            <h3>Belum ada sertifikat di sini</h3>
+            <p>Coba kategori lain atau periksa kembali koleksi sertifikat.</p>
+          </div>
+
+          <!-- PAGINATION -->
+          <div class="pagination">
+            <p id="pageInfo">Showing 0 certificates</p>
+            <div>
+              <button id="prevPage" type="button" aria-label="Halaman sebelumnya">←</button>
+              <span id="pageNumbers"></span>
+              <button id="nextPage" type="button" aria-label="Halaman berikutnya">→</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <a class="brand" href="index.html">Kanaya<span>.</span></a>
+    
+    <span>© <span id="year"></span> Kanaya Naila</span>
+  </footer>
+
+  <!-- CERTIFICATE DETAIL MODAL -->
+  <div class="certificate-modal" id="certificateModal" aria-hidden="true">
+    <div class="modal-overlay" data-close-modal></div>
+    <section class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModal" type="button" aria-label="Tutup popup">&times;</button>
+      <div class="modal-image">
+        <img id="modalImage" src="" alt="">
+      </div>
+      <div class="modal-info">
+        <span class="pill" id="modalCategory">Certificate</span>
+        <h2 id="modalTitle">Judul Sertifikat</h2>
+        <p class="modal-issuer" id="modalIssuer"></p>
+        <div class="modal-divider"></div>
+        <h3>About This Certificate</h3>
+        <p id="modalDescription"></p>
+        <a id="modalViewImage" href="#" target="_blank" rel="noopener" class="modal-button">View Full Certificate ↗</a>
+      </div>
+    </section>
+  </div>
+
+  <script src="certificates.js"></script>
+</body>
+</html>
